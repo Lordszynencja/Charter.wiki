@@ -3,7 +3,7 @@
 - Charter and [DLC Builder](https://github.com/iminashi/Rocksmith2014.NET/releases)  
 ### Optional:  
 - a video of a live performance or an official playthrough with well visible player  
-- prepare stems from the audio  
+- audio stems  
 - account on CustomsForge to share your chart and ask for feedback  
 
 [Next step - Creating new empty project using song audio](https://github.com/Lordszynencja/Charter/wiki/Creating-new-empty-project-using-song-audio)  
