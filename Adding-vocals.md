@@ -13,7 +13,7 @@ Phrase end flag cause the lyric to be last part in a line.
 
 You can right click on the vocal to remove it or double left click to edit it. You can use `w` to toggle the "word part" flag and `e` to toggle the "phrase end" flag.
 
-Example of a vocal line, you can notice that it shows how it will look in a result above the editing area:
+Example of a vocal line, you can notice that it shows how it will look as a result on top of the editing area:
 
 <img width="914" height="145" alt="Example" src="https://github.com/user-attachments/assets/9b2d1bbc-a286-44f6-afe6-702e0cd49483" />
 
