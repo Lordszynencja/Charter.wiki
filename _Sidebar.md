@@ -19,7 +19,7 @@ CREATION IN PROGRESS
 > Step 2  
 > Step 3  
 
-[Sound options](https://github.com/Lordszynencja/Charter/wiki/Sound-in-Charter)
+[Sound options](https://github.com/Lordszynencja/Charter/wiki/Sound-in-Charter)  
 [Techniques overview](https://github.com/Lordszynencja/Charter/wiki)  
 [CustomsForge charting standards](https://ignition4.customsforge.com/kb/article/Charting/charting-standards)  
 [CustomsForge charting standards in depth](https://ignition4.customsforge.com/kb/article/Charting/what-are-charting-standards)
