@@ -7,7 +7,7 @@ CREATION IN PROGRESS
 [Creating a chart from scratch](https://github.com/Lordszynencja/Charter/wiki/Creating-a-chart-from-scratch)  
 > 1. [Creating new empty project using song audio](https://github.com/Lordszynencja/Charter/wiki/Creating-new-empty-project-using-song-audio)  
 > 1. [Preparing the tempo map](https://github.com/Lordszynencja/Charter/wiki/Preparing-the-tempo-map)  
-> 1. Adding an arrangement  
+> 1. [Adding an arrangement](https://github.com/Lordszynencja/Charter/wiki/Adding-an-arrangement)  
 > 1. Validating and fixing issues  
 > 1. (Optional) Adding vocals  
 > 1. (Optional) Adding showlights  
