@@ -12,8 +12,8 @@
 # The plan of getting a chart done:
 1. Creating new empty project using song audio, optionally loading the stems
 1. Preparing the tempo map
-1. (Optional) Adding vocals
 1. Adding an arrangement
+1. (Optional) Adding vocals
 1. (Optional) Adding showlights
 1. Validating and fixing issues
 1. Building a file in DLCB
