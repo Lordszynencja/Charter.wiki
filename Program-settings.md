@@ -1,5 +1,3 @@
-TODO explain the program configuration
-
 ## Config
 You can access this by using `File > Config` menu. Values that you might want to set on first use will be markked with an asterisk (*)
 
