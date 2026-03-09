@@ -5,7 +5,7 @@ To add lyrics, you need to first add a vocal path. Usually you only create one v
 
 
 ### Editing vocals
-You can right click to add a vocal note. Type the text into the input, then add flags if necessary and accept. You can also write `-` to make it a word part and `+` to make it a phrase end.  
+You can right click to add a vocal note. Type the text into the input, then add flags if necessary and accept. You can also write `-` at the end to make it a word part or `+` to make it a phrase end.  
 Word part flag causes the word to lyric to join the next one without space.  
 Phrase end flag cause the lyric to be last part in a line.
 
