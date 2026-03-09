@@ -7,6 +7,7 @@
 ### Optional:
 - a video of a live performance or an official playthrough with well visible player
 - prepare stems from the audio
+- account on CustomsForge to share your chart and ask for feedback
 
 # The plan of getting a chart done:
 1. Creating new empty project using song audio, optionally loading the stems
