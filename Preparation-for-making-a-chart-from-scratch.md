@@ -4,6 +4,6 @@
 ### Optional:  
 - a video of a live performance or an official playthrough with well visible player  
 - audio stems  
-- account on CustomsForge to share your chart and ask for feedback  
+- account on [CustomsForge](https://customsforge.com) and/or being on their [Discord server](https://discord.com/invite/SFGwY8Mg) to share your chart and ask for feedback  
 
 [Next step - Creating new empty project using song audio](https://github.com/Lordszynencja/Charter/wiki/Creating-new-empty-project-using-song-audio)  
