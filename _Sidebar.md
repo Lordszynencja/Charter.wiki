@@ -15,9 +15,12 @@ CREATION IN PROGRESS
 > 1. [Testing and final tweaks](https://github.com/Lordszynencja/Charter/wiki/Testing-and-final-tweaks)  
 
 [Creating a chart from existing tab](https://github.com/Lordszynencja/Charter/wiki/Creating-a-chart-from-scratch)  
-> Step 1  
-> Step 2  
-> Step 3  
+> 1. [Creating a project using a tab](https://github.com/Lordszynencja/Charter/wiki/Creating-a-project-using-a-tab)  
+> 1. [Validating and fixing issues](https://github.com/Lordszynencja/Charter/wiki/Validating-and-fixing-issues)  
+> 1. [(Optional) Adding vocals](https://github.com/Lordszynencja/Charter/wiki/Adding-vocals)  
+> 1. [(Optional) Adding showlights](https://github.com/Lordszynencja/Charter/wiki/Adding-showlights)  
+> 1. [Building a file in DLCB](https://github.com/Lordszynencja/Charter/wiki/Building-a-file-in-DLCB)  
+> 1. [Testing and final tweaks](https://github.com/Lordszynencja/Charter/wiki/Testing-and-final-tweaks)  
 
 [Sound options](https://github.com/Lordszynencja/Charter/wiki/Sound-in-Charter)  
 [Techniques overview](https://github.com/Lordszynencja/Charter/wiki)  
