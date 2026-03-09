@@ -23,4 +23,4 @@ Currently available fields are:
 You can use `File > Add audio stem` to add stems to the song, they could contain any audio that would help you make the song for example separated instruments etc.  
 If silence will be added or removed to the main audio later, the loaded stems will be offset by that amount.
 
-[Next step - Preparing the tempo map]()
+[Next step - Preparing the tempo map](https://github.com/Lordszynencja/Charter/wiki/Preparing-the-tempo-map)
