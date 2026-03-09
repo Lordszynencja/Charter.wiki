@@ -5,9 +5,14 @@ CREATION IN PROGRESS
 [First time setup](https://github.com/Lordszynencja/Charter/wiki/First-time-setup)
 ***
 [Creating a chart from scratch](https://github.com/Lordszynencja/Charter/wiki/Creating-a-chart-from-scratch)  
-> Step 1  
-> Step 2  
-> Step 3  
+> 1. [Creating new empty project using song audio](https://github.com/Lordszynencja/Charter/wiki/Creating-new-empty-project-using-song-audio)  
+> 1. Preparing the tempo map  
+> 1. Adding an arrangement  
+> 1. (Optional) Adding vocals  
+> 1. (Optional) Adding showlights  
+> 1. Validating and fixing issues  
+> 1. Building a file in DLCB  
+> 1. Testing and final tweaks  
 
 [Creating a chart from existing tab](https://github.com/Lordszynencja/Charter/wiki/Creating-a-chart-from-scratch)  
 > Step 1  
