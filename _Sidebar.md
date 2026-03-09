@@ -10,9 +10,9 @@ CREATION IN PROGRESS
 > 1. [Adding an arrangement](https://github.com/Lordszynencja/Charter/wiki/Adding-an-arrangement)  
 > 1. [Validating and fixing issues](https://github.com/Lordszynencja/Charter/wiki/Validating-and-fixing-issues)  
 > 1. [(Optional) Adding vocals](https://github.com/Lordszynencja/Charter/wiki/Adding-vocals)  
-> 1. (Optional) Adding showlights  
-> 1. Building a file in DLCB  
-> 1. Testing and final tweaks  
+> 1. [(Optional) Adding showlights](https://github.com/Lordszynencja/Charter/wiki/Adding-showlights)  
+> 1. [Building a file in DLCB](https://github.com/Lordszynencja/Charter/wiki/Building-a-file-in-DLCB)  
+> 1. [Testing and final tweaks](https://github.com/Lordszynencja/Charter/wiki/Testing-and-final-tweaks)  
 
 [Creating a chart from existing tab](https://github.com/Lordszynencja/Charter/wiki/Creating-a-chart-from-scratch)  
 > Step 1  
