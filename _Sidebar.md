@@ -1,7 +1,7 @@
 CREATION IN PROGRESS
 
 ***
-[Home](https://github.com/Lordszynencja/Charter/wiki)
+[Home](https://github.com/Lordszynencja/Charter/wiki)  
 [First time setup](https://github.com/Lordszynencja/Charter/wiki/First-time-setup)
 ***
 [Creating a chart from scratch](https://github.com/Lordszynencja/Charter/wiki/Creating-a-chart-from-scratch)  
