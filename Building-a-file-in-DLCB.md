@@ -1,5 +1,6 @@
 After you are ready to pack your chart into a psarc file that can be used in the game, you need to set the data in DLC Builder.
-The steps you need to take are:
+
+The steps you need to take (assuming you set up the DLCB properly), are:
 1. Load all arrangements, including guitar/bass, vocals and showlights.
 1. Set up the tones used.
 1. Select main audio and create preview audio.
