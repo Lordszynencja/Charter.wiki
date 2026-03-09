@@ -1,5 +1,5 @@
 [Home](https://github.com/Lordszynencja/Charter/wiki)  
-[First time setup](https://github.com/Lordszynencja/Charter/wiki/First-time-setup)  
+[Program settings](https://github.com/Lordszynencja/Charter/wiki/Program-settings)  
 [Sound options](https://github.com/Lordszynencja/Charter/wiki/Sound-in-Charter)  
 [Techniques overview](https://github.com/Lordszynencja/Charter/wiki/Techniques-overview)  
 [CustomsForge charting standards](https://ignition4.customsforge.com/kb/article/Charting/charting-standards)  
