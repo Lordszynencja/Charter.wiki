@@ -1,6 +1,3 @@
-# How to create a chart when starting from only audio  
-
-## Before making a chart  
 ### What do you need:  
 - song's audio in a recognizable format (currently wav, flac, mp3 or ogg)  
 - Charter and [DLC Builder](https://github.com/iminashi/Rocksmith2014.NET/releases)  
