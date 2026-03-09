@@ -9,14 +9,4 @@
 - prepare stems from the audio  
 - account on CustomsForge to share your chart and ask for feedback  
 
-## The plan of getting a chart done:
-1. Creating new empty project using song audio  
-1. Preparing the tempo map  
-1. Adding an arrangement  
-1. Validating and fixing issues  
-1. (Optional) Adding vocals  
-1. (Optional) Adding showlights  
-1. Building a file in DLCB  
-1. Testing and final tweaks  
-
-[First step - Creating new empty project using song audio](https://github.com/Lordszynencja/Charter/wiki/Creating-new-empty-project-using-song-audio)  
+[Next step - Creating new empty project using song audio](https://github.com/Lordszynencja/Charter/wiki/Creating-new-empty-project-using-song-audio)  
