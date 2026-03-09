@@ -1,4 +1,4 @@
-[First time setup](https://github.com/Lordszynencja/Charter/wiki/First-time-setup)
+[First time setup](https://github.com/Lordszynencja/Charter/wiki/First-time-setup)  
 [Sound options](https://github.com/Lordszynencja/Charter/wiki/Sound-in-Charter)  
 [Techniques overview](https://github.com/Lordszynencja/Charter/wiki)  
 [CustomsForge charting standards](https://ignition4.customsforge.com/kb/article/Charting/charting-standards)  
