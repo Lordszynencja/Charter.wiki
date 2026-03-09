@@ -10,7 +10,7 @@
 - account on CustomsForge to share your chart and ask for feedback
 
 # The plan of getting a chart done:
-1. Creating new empty project using song audio, optionally loading the stems
+1. Creating new empty project using song audio
 1. Preparing the tempo map
 1. Adding an arrangement
 1. (Optional) Adding vocals
