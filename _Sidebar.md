@@ -6,7 +6,7 @@ CREATION IN PROGRESS
 ***
 [Creating a chart from scratch](https://github.com/Lordszynencja/Charter/wiki/Creating-a-chart-from-scratch)  
 > 1. [Creating new empty project using song audio](https://github.com/Lordszynencja/Charter/wiki/Creating-new-empty-project-using-song-audio)  
-> 1. Preparing the tempo map  
+> 1. [Preparing the tempo map](https://github.com/Lordszynencja/Charter/wiki/Preparing-the-tempo-map)  
 > 1. Adding an arrangement  
 > 1. (Optional) Adding vocals  
 > 1. (Optional) Adding showlights  
@@ -19,6 +19,7 @@ CREATION IN PROGRESS
 > Step 2  
 > Step 3  
 
+TODO Some more information page links? todo: Explaining of audio things  
 [Techniques overview](https://github.com/Lordszynencja/Charter/wiki)  
 [CustomsForge charting standards](https://ignition4.customsforge.com/kb/article/Charting/charting-standards)  
 [CustomsForge charting standards in depth](https://ignition4.customsforge.com/kb/article/Charting/what-are-charting-standards)
