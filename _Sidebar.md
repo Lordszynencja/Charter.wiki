@@ -22,7 +22,7 @@
 <details>
 <summary>Creating a chart from existing tab</summary>
 
-1. [Creating a project using a tab](https://github.com/Lordszynencja/Charter/wiki/Creating-a-project-using-a-tab)  
+1. [Importing existing tab or project](https://github.com/Lordszynencja/Charter/wiki/Creating-a-project-using-existing-tab-or-project)  
 1. [Validating and fixing issues](https://github.com/Lordszynencja/Charter/wiki/Validating-and-fixing-issues)  
 1. [(Optional) Adding vocals](https://github.com/Lordszynencja/Charter/wiki/Adding-vocals)  
 1. [(Optional) Adding showlights](https://github.com/Lordszynencja/Charter/wiki/Adding-showlights)  
