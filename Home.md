@@ -1,9 +1,30 @@
-### Welcome to the Charter wiki!  
-
-Here we will explain how to use Charter and and how to make a proper CDLC for Rocksmith with it.  
-
-[First time setup](https://github.com/Lordszynencja/Charter/wiki/First-time-setup)  
-[Creating a chart from scratch](https://github.com/Lordszynencja/Charter/wiki/Creating-a-chart-from-scratch)  
-[Creating a chart from GP file]()  
+[First time setup](https://github.com/Lordszynencja/Charter/wiki/First-time-setup)
 [Sound options](https://github.com/Lordszynencja/Charter/wiki/Sound-in-Charter)  
-[Loading existing chart]()  
+[Techniques overview](https://github.com/Lordszynencja/Charter/wiki)  
+[CustomsForge charting standards](https://ignition4.customsforge.com/kb/article/Charting/charting-standards)  
+[CustomsForge charting standards in depth](https://ignition4.customsforge.com/kb/article/Charting/what-are-charting-standards)
+
+<details>
+<summary>Creating a chart from scratch</summary>
+
+1. [Preparation for making a chart from scratch](https://github.com/Lordszynencja/Charter/wiki/Preparation-for-making-a-chart-from-scratch)  
+1. [Creating new empty project using song audio](https://github.com/Lordszynencja/Charter/wiki/Creating-new-empty-project-using-song-audio)  
+1. [Preparing the tempo map](https://github.com/Lordszynencja/Charter/wiki/Preparing-the-tempo-map)  
+1. [Adding an arrangement](https://github.com/Lordszynencja/Charter/wiki/Adding-an-arrangement)  
+1. [Validating and fixing issues](https://github.com/Lordszynencja/Charter/wiki/Validating-and-fixing-issues)  
+1. [(Optional) Adding vocals](https://github.com/Lordszynencja/Charter/wiki/Adding-vocals)  
+1. [(Optional) Adding showlights](https://github.com/Lordszynencja/Charter/wiki/Adding-showlights)  
+1. [Building a file in DLCB](https://github.com/Lordszynencja/Charter/wiki/Building-a-file-in-DLCB)  
+1. [Testing and final tweaks](https://github.com/Lordszynencja/Charter/wiki/Testing-and-final-tweaks)  
+</details>
+
+<details>
+<summary>Creating a chart from existing tab</summary>
+
+1. [Creating a project using a tab](https://github.com/Lordszynencja/Charter/wiki/Creating-a-project-using-a-tab)  
+1. [Validating and fixing issues](https://github.com/Lordszynencja/Charter/wiki/Validating-and-fixing-issues)  
+1. [(Optional) Adding vocals](https://github.com/Lordszynencja/Charter/wiki/Adding-vocals)  
+1. [(Optional) Adding showlights](https://github.com/Lordszynencja/Charter/wiki/Adding-showlights)  
+1. [Building a file in DLCB](https://github.com/Lordszynencja/Charter/wiki/Building-a-file-in-DLCB)  
+1. [Testing and final tweaks](https://github.com/Lordszynencja/Charter/wiki/Testing-and-final-tweaks)  
+</details>
