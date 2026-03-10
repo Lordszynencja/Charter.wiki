@@ -1,28 +1,28 @@
-TODO
+<details>
 
-importing GP5/GP8 tab
-unpacking and importing a psarc
-
-<spoiler>
   <summary>Creating project based on a GP7+ tab containing audio</summary>
 
   To make a project based on GP7+ tab with audio, you need to use `File > New project > Project from GP7+ file`.  
   You will get a popup asking where the project folder should be created, just like for creating empty project.
   After you choose and click `Save`, the project will be created using the tab and audio from the given file.
-</spoiler>
-<spoiler>
+</details>
+
+<details>
+
   <summary>Creating project by importing a Guitar Pro tab</summary>
 
   To make a project based on GP tab, you need to first create an empty project using chosen audio file, and then import a tab by dragging and dropping it on the editor or using `File > Import > Guitar Pro File`.  
-</spoiler>
-<spoiler>
+</details>
+
+<details>
+
   <summary>Creating project by importing a psarc</summary>
 
   To make a project based on psarc, you first need to unpack it using DLCB.  
   First, if you didn't already, you might want to set it up for automatically transforming `.wem` files into `.ogg` or `.wav` files, by going to the `File > Configuration` and there, in the `Import` tab, you want to select `Convert audio` to either ogg or wav. You can also set the `Remove DD levels` flag here so you don't have to do that later.  
   You unpack psarc by using `File > Import PSARC file...` menu option. You can select where the psarc will be unpacked, then go to Charter.
   In Charter, you use `File > New project > Project from RS XML`, then select the audio file and first RS XML. After that you can add other arrangements by importing them normally.
-</spoiler>
+</details>
 
 ### Important!
 If you import a GP tab, it's very important to check for bugs as GP tab style is a lot different than what we need in Rocksmith. Just importing a tab isn't enough to make a good chart.
