@@ -1,5 +1,7 @@
 ### Arrangement
-Single path that contains notes, hand shapes, chord templates, sections, phrases, events, tone changes, FHPs and tuning. In game it will appear as a single path to play.
+Single path that contains notes, hand shapes, chord templates, sections, phrases, events, tone changes, FHPs, type, tuning and capo. In game it will appear as a single path to play.
+Arrangement types are Lead, Rhythm, Combo and Bass.  
+Arrangement subtypes are Main, Bonus and Alternate.  
 
 <details>
   <summary>Example</summary>
@@ -8,8 +10,27 @@ Single path that contains notes, hand shapes, chord templates, sections, phrases
   <img width="402" height="347" alt="obraz" src="https://github.com/user-attachments/assets/0374494e-e0f1-4a85-95ae-f408122e014f" />
 </details>
 
+### Bookmark
+Point in the chart that you want to have quick access to.
+
 ### Chart
 The whole information related to a song. It contains tempo map, all the arrangements, vocal paths, showlights, song information and some metadata for the editor.
+
+### Chord
+Set of notes hat should be played together. The name, fretting and fingering is decided by the template.
+
+### Chord template
+Name, frets and fingering of a chord. Chord templates are used for chords and hand shapes.
+
+<details>
+  <summary>Example</summary>
+
+  Example of a power chord:  
+  <img width="575" height="295" alt="chord template" src="https://github.com/user-attachments/assets/38f90821-d517-4dce-9eb7-baa014781a20" />
+</details>
+
+### Events
+Special triggers for ingame events like people clapping or making noise.
 
 ### FHP/Fret Hand Position
 Position of the fretting hand on the fretboard. The lower number is where the first finger should be placed and the higher number is how far the player should reach from that position (including tapping).  
@@ -35,7 +56,7 @@ Default width of the FHP is 4, it should never go below 4. Higher number is not 
 ### Hand Shape
 Shape that you should hold with your fretting hand for as long as the shape stays.  
 In the 2D editor, it shows as blue higlight and a line under the chart board.  
-In the game and 3D preview, hand shapes are shown as fingers on the fretboard, as well as a highlight around the FHP lanes.
+In the game and 3D preview, hand shapes are shown as fingers on the fretboard, as well as a highlight around the FHP lanes. They are used under chords and arpeggios.
 
 <details>
   <summary>Examples</summary>
@@ -51,6 +72,9 @@ A level in an arrangement contains notes for phrases played on that level.
 Usually levels are created by the tools, and charter only makes one level containing notes for top difficulty.  
 When a phrase has max difficulty of N, it will use levels from 0 to N as versions of the phrase for dynamic difficulty. Notes on levels higher than max phrase difficulty will not be used.  
 Unless you want to make difficulties manually, you never need to work with levels.
+
+### Note
+Single note with fret, string and flags for different techniques.
 
 ### Phrase
 Part of the song used for practice and difficulty selection. In the game, it shows as the orange(non-max difficulty)/purple(max difficulty) blocks on the difficulty graph.  
@@ -87,6 +111,9 @@ When you set a section, you must set a phrase at the same point.
 
 ### Showlights
 List of changes of fog and beam colors throughout the song. Visual only.  
+
+### Stem
+Single audio file. Stems can be used to quickly change between different versions of the song.
 
 ### Tempo map
 List of positions of beats in the song. Everything else in the chart is positioned based on it.
