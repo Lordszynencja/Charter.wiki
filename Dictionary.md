@@ -1,4 +1,4 @@
-### Arrangement
+## Arrangement
 Single path that contains notes, hand shapes, chord templates, sections, phrases, events, tone changes, FHPs, type, tuning and capo. In game it will appear as a single path to play.
 Arrangement types are Lead, Rhythm, Combo and Bass.  
 Arrangement subtypes are Main, Bonus and Alternate.  
@@ -10,16 +10,16 @@ Arrangement subtypes are Main, Bonus and Alternate.
   <img width="402" height="347" alt="obraz" src="https://github.com/user-attachments/assets/0374494e-e0f1-4a85-95ae-f408122e014f" />
 </details>
 
-### Bookmark
+## Bookmark
 Point in the chart that you want to have quick access to.
 
-### Chart
+## Chart
 The whole information related to a song. It contains tempo map, all the arrangements, vocal paths, showlights, song information and some metadata for the editor.
 
-### Chord
+## Chord
 Set of notes hat should be played together. The name, fretting and fingering is decided by the template.
 
-### Chord template
+## Chord template
 Name, frets and fingering of a chord. Chord templates are used for chords and hand shapes.
 
 <details>
@@ -29,10 +29,10 @@ Name, frets and fingering of a chord. Chord templates are used for chords and ha
   <img width="575" height="295" alt="chord template" src="https://github.com/user-attachments/assets/38f90821-d517-4dce-9eb7-baa014781a20" />
 </details>
 
-### Events
-Special triggers for ingame events like people clapping or making noise.
+## Event
+Special trigger for ingame event like people clapping or making noise.
 
-### FHP/Fret Hand Position
+## FHP/Fret Hand Position
 Position of the fretting hand on the fretboard. The lower number is where the first finger should be placed and the higher number is how far the player should reach from that position (including tapping).  
 Default width of the FHP is 4, it should never go below 4. Higher number is not shown if FHP is of default width.
 
@@ -53,7 +53,7 @@ Default width of the FHP is 4, it should never go below 4. Higher number is not 
   <img width="327" height="231" alt="FHP_tap_3D" src="https://github.com/user-attachments/assets/f8f9161c-9cbb-4b88-a0f8-795f1f71c3a7" />
 </details>
 
-### Hand Shape
+## Hand Shape
 Shape that you should hold with your fretting hand for as long as the shape stays.  
 In the 2D editor, it shows as blue higlight and a line under the chart board.  
 In the game and 3D preview, hand shapes are shown as fingers on the fretboard, as well as a highlight around the FHP lanes. They are used under chords and arpeggios.
@@ -67,16 +67,16 @@ In the game and 3D preview, hand shapes are shown as fingers on the fretboard, a
   <img width="382" height="327" alt="hand shape 3D" src="https://github.com/user-attachments/assets/7347a6e5-6194-44a9-970a-b605d9979661" />
 </details>
 
-### Level
+## Level
 A level in an arrangement contains notes for phrases played on that level.  
 Usually levels are created by the tools, and charter only makes one level containing notes for top difficulty.  
 When a phrase has max difficulty of N, it will use levels from 0 to N as versions of the phrase for dynamic difficulty. Notes on levels higher than max phrase difficulty will not be used.  
 Unless you want to make difficulties manually, you never need to work with levels.
 
-### Note
+## Note
 Single note with fret, string and flags for different techniques. Can have a tail which describes sustain.
 
-### Phrase
+## Phrase
 Part of the song used for practice and difficulty selection. In the game, it shows as the orange(non-max difficulty)/purple(max difficulty) blocks on the difficulty graph.  
 There are 2 special sections for the start and end of the song, `COUNT`, that should be set one bar before the first bar where notes exist, and `END`, which should be placed after last note.  
 Similar phrases level up together in dynamic difficulty.  
@@ -96,7 +96,7 @@ Phrases can be set as solos, which changes how game suggests tasks for the song.
   <img width="971" height="367" alt="Repeating phrase" src="https://github.com/user-attachments/assets/31e634f7-b6e8-473e-8a3e-bb81cc45dac4" />
 </details>
 
-### Section
+## Section
 Part of the song, like Verse, Chorus or Solo. Can only be set to one of the values from the list. In the game, it shows as orange bar under the difficulty graph.  
 Section can be partioned into multiple phrases.  
 Each arrangement needs at least one section.  
@@ -109,16 +109,16 @@ When you set a section, you must set a phrase at the same point.
   <img width="110" height="79" alt="section" src="https://github.com/user-attachments/assets/d9d8b222-6159-449a-b463-6649e303a169" />
 </details>
 
-### Showlights
+## Showlights
 List of changes of fog and beam colors throughout the song. Visual only.  
 
-### Stem
+## Stem
 Single audio file. Stems can be used to quickly change between different versions of the song.
 
-### Tempo map
+## Tempo map
 List of positions of beats in the song. Everything else in the chart is positioned based on it.
 
-### Tone change
+## Tone change
 Point in the song when the tone changes. When the song starts, default arrangement tone is set.  
 Depending if the tone name has `distortion` or `overdrive` in the name, it will change the MIDI instrument for playback.
 
@@ -128,7 +128,7 @@ Depending if the tone name has `distortion` or `overdrive` in the name, it will 
   <img width="121" height="291" alt="tone_change" src="https://github.com/user-attachments/assets/f52e561b-d7f3-4691-a76a-89323dd7f138" />
 </details>
 
-### Vocals/Vocal path
+## Vocals/Vocal path
 A path for lyrics of the song. Each vocal is usually one word or syllable, with flags for connecting it to next vocal or ending the lyric line.
 
 <details>
