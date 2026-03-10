@@ -1,6 +1,13 @@
 ### Arrangement
 Single path that contains notes, hand shapes, chord templates, sections, phrases, events, tone changes, FHPs and tuning. In game it will appear as a single path to play.
 
+<details>
+  <summary>Example</summary>
+
+  Arrangement options for Main Lead arrangement with E standard tuning, A=440Hz and starting tone being `lead_distortion`:  
+  <img width="402" height="347" alt="obraz" src="https://github.com/user-attachments/assets/0374494e-e0f1-4a85-95ae-f408122e014f" />
+</details>
+
 ### Chart
 The whole information related to a song. It contains tempo map, all the arrangements, vocal paths, showlights, song information and some metadata for the editor.
 
@@ -94,6 +101,6 @@ A path for lyrics of the song. Each vocal is usually one word or syllable, with 
 <details>
   <summary>Example</summary>
 
-  Vocal line:
+  Vocal line:  
   <img width="561" height="121" alt="vocal line" src="https://github.com/user-attachments/assets/d67e9bd5-1a9c-488b-9059-9fc03af59b1f" />
 </details>
