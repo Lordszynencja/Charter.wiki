@@ -28,12 +28,6 @@ You can use the errors tab to check a list of errors in the chart. Any error can
 
     This happens if you have different finger in the chord than in the hand shape.  
     To fix it, change the fingering or use the `Set template on chords` button of the hand shape.
-
-    Example chord:  
-    <img width="553" height="197" alt="Chord" src="https://github.com/user-attachments/assets/0116d02f-c95c-4ef9-826e-8cdf1c641dff" />
-
-    Example hand shape:  
-    <img width="552" height="195" alt="Hand shape" src="https://github.com/user-attachments/assets/0b11900b-b60d-4de7-b10a-aba21af6e7e5" />
   </details>
 - <details>
     <summary>First beat is set before 10 seconds have passed</summary>
@@ -48,16 +42,46 @@ You can use the errors tab to check a list of errors in the chart. Any error can
     To fix it, change the fingering or FHP.
   </details>
 - <details>
+    <summary>Fret Hand Position change inside a Hand Shape</summary>
+
+    This happens if your FHPs is inside a hand shape, which means player would have to move their hand while holding a shape.  
+    To fix it, either remove the FHP or split the hand shape.
+  </details>
+- <details>
+    <summary>Fret Hand Position too close to next one (<5 ms)</summary>
+
+    This happens if your FHPs are too close to each other, which means the player would have to almost instantly shift their hand. Usually that's a result of importing arrangement that wasn't properly synchronized to grid.  
+    To fix it, move or remove one of the FHPs.
+  </details>
+- <details>
+    <summary>Fret Hand Position starts on fret below or equal to capo/0</summary>
+
+    This happens if your arrangement is bugged (for example imported arrangement with error) or you use capo and set the FHP to below it in some place.  
+    To fix it, change the wrong FHP.
+  </details>
+- <details>
     <summary>Fret in sound is different than fret in hand shape under it on the same string</summary>
 
     This happens if you have different frets in the chord than in the hand shape.  
     To fix it, change the frets or use the `Set template on chords` button of the hand shape.
+  </details>
+- <details>
+    <summary>Note fret is below capo, for open string it should be equal</summary>
 
-    Example chord:  
-    <img width="557" height="201" alt="Chord" src="https://github.com/user-attachments/assets/d4cf0b62-3202-410a-9d83-74e0e52bc18b" />
+    This happens if you have a note that has fret below the capo, which is incorrect.  
+    To fix it, change the fret to either capo fret (for open string) or other value.
+  </details>
+- <details>
+    <summary>Note in wrong FHP</summary>
 
-    Example hand shape:  
-    <img width="555" height="206" alt="Hand shape" src="https://github.com/user-attachments/assets/9124ccac-d741-45d2-9b5e-902e19186535" />
+    Note is outside of the FHP range.  
+    Change the FHP accordingly.
+  </details>
+- <details>
+    <summary>Slide starts on open string</summary>
+
+    This happens if you have a slide that starts from open string, which is not allowed in the game.  
+    To fix it, remove the slide or change the fret to first.
   </details>
 
 When you think that everything is good in given place, check the preview to see how it will look in the game.
