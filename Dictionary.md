@@ -74,7 +74,7 @@ When a phrase has max difficulty of N, it will use levels from 0 to N as version
 Unless you want to make difficulties manually, you never need to work with levels.
 
 ### Note
-Single note with fret, string and flags for different techniques.
+Single note with fret, string and flags for different techniques. Can have a tail which describes sustain.
 
 ### Phrase
 Part of the song used for practice and difficulty selection. In the game, it shows as the orange(non-max difficulty)/purple(max difficulty) blocks on the difficulty graph.  
