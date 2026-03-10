@@ -85,6 +85,12 @@ When you set a section, you must set a phrase at the same point.
   <img width="110" height="79" alt="section" src="https://github.com/user-attachments/assets/d9d8b222-6159-449a-b463-6649e303a169" />
 </details>
 
+### Showlights
+List of changes of fog and beam colors throughout the song. Visual only.  
+
+### Tempo map
+List of positions of beats in the song. Everything else in the chart is positioned based on it.
+
 ### Tone change
 Point in the song when the tone changes. When the song starts, default arrangement tone is set.  
 Depending if the tone name has `distortion` or `overdrive` in the name, it will change the MIDI instrument for playback.
