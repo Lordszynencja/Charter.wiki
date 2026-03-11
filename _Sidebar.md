@@ -2,7 +2,8 @@
 [Program settings](https://github.com/Lordszynencja/Charter/wiki/Program-settings)  
 [Sound options](https://github.com/Lordszynencja/Charter/wiki/Sound-in-Charter)  
 [Dictionary](https://github.com/Lordszynencja/Charter/wiki/Dictionary)  
-[Techniques overview](https://github.com/Lordszynencja/Charter/wiki/Techniques-overview)  
+[Styling guide](https://github.com/Lordszynencja/Charter/wiki/Styling-guide)  
+
 [CustomsForge charting standards](https://ignition4.customsforge.com/kb/article/Charting/charting-standards)  
 [CustomsForge charting standards in depth](https://ignition4.customsforge.com/kb/article/Charting/what-are-charting-standards)
 
