@@ -1,4 +1,4 @@
-### Basic edit
+## Basic edit
 You can click and drag the beats to put them in proper places. When you do that, the beat becomes anchored, which means it won't be moved unless you move it specifically. It's denoted by a little arrow on the top of the beat line, as well as it showing the BPM. <img width="85" height="23" alt="beat anchor" src="https://github.com/user-attachments/assets/7627b7aa-cbd2-437c-8010-c2d631508014" />  
 When dragging the beat, every beat between dragged one and last anchored and next anchored will also be spread evenly between anchored beats. First beat is always counted as anchored. If there is no anchored beat after the one you drag, it will use the bpm calculated for the previous beats.  
 The only exception is dragging first beat, which moves the whole chart, setting an offset.  
@@ -25,7 +25,7 @@ You can see a waveform graph in the chart area, it can help you with placing the
 ### Other helpful features
 Claps/metronome, changing speed and using stems can be useful when estimating if the beats land in the right spots, you can find more information about them in [Sound options](https://github.com/Lordszynencja/Charter/wiki/Sound-in-Charter).
 
-### Leading silence  
+## Leading silence  
 When you are done with the tempo map, you should add a leading silence to your chart. Standard requires first beat in the song to be at least 10 seconds in, with that time being silence. To quickly set it, use `Edit > Add default silence with empty bars`.  
 You want to have one empty measure for the COUNT phrase, so set the number of bars added accordingly, if you put first beat at the start of the song then add just 1, but if you put the first beat after a non-guitar intro, you need to fill that with bars and then add one. You can add leading silence multiple times if you add less than enough though so don't worry.  
 Before:  
