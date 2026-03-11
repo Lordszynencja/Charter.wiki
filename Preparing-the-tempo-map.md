@@ -34,7 +34,7 @@ Before:
 <img width="302" height="147" alt="popup for creating default silence" src="https://github.com/user-attachments/assets/ad1d27ba-b11c-441d-adcc-f69f1759ff83" />
 
 After adding default silence and 1 empty bar (notice that the first beat is at 10 seconds and the non-silent audio now starts at second bar):  
-<img width="1460" height="437" alt="tempo map after leading silence added" src="https://github.com/user-attachments/assets/97bd11ba-ae5f-466f-a5a7-b198ba674e08" />
+<img width="730" height="218" alt="tempo map after leading silence added" src="https://github.com/user-attachments/assets/97bd11ba-ae5f-466f-a5a7-b198ba674e08" />
 
 If you forget to do it, it can be done at any point in the process as it moves everything properly.
 
