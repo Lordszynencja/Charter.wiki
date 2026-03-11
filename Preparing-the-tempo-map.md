@@ -26,7 +26,8 @@ You can see a waveform graph in the chart area, it can help you with placing the
 Claps/metronome, changing speed and using stems can be useful when estimating if the beats land in the right spots, you can find more information about them in [Sound options](https://github.com/Lordszynencja/Charter/wiki/Sound-in-Charter).
 
 ### Leading silence  
-When you are done with the tempo map, you should add a leading silence to your chart. Standard requires first beat in the song to be at least 10 seconds into the audio. To quickly set it, use `Edit > Add default silence with empty bars`. If your first beat happens where the first note will be placed, you want to have empty bars before it for the COUNT phrase. If your first beat is placed where no guitars were yet playing, for example because the song has an intro on keyboard, drums or vocal only, you can set the bars added to 0.  
+When you are done with the tempo map, you should add a leading silence to your chart. Standard requires first beat in the song to be at least 10 seconds in, with that time being silence. To quickly set it, use `Edit > Add default silence with empty bars`.  
+You want to have one empty measure for the COUNT phrase, so set the number of bars added accordingly, if you put first beat at the start of the song then add just 1, but if you put the first beat after a non-guitar intro, you need to fill that with bars and then add one. You can add leading silence multiple times if you add less than enough though so don't worry.
 Before:  
 <img width="602" height="435" alt="tempo map before leading silence added" src="https://github.com/user-attachments/assets/ed7a8b6d-cecb-4278-8450-cf1c436b2d9e" />
 
