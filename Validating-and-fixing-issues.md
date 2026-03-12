@@ -84,6 +84,8 @@ You can use the errors tab to check a list of errors in the chart. Any error can
   To fix it, remove the slide or change the fret to first.
 </details>
 
+TODO other errors explanations
+
 When you think that everything is good in given place, check the preview to see how it will look in the game.
 
 [Next step - Adding vocals](https://github.com/Lordszynencja/Charter/wiki/Adding-vocals)
