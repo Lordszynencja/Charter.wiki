@@ -38,4 +38,10 @@ You can change the speed of the playback using the input on toolbar or with shor
 You can apply Low, Band and High pass filters to the playing audio using buttons on the toolbar.  
 <img width="139" height="36" alt="obraz" src="https://github.com/user-attachments/assets/78117a39-137d-4f2d-8164-5daabacb3f11" />  
 You can right click on the specific filter to change its settings.  
-<img width="302" height="222" alt="obraz" src="https://github.com/user-attachments/assets/0db6293d-88b2-42f0-8821-ccfc49a11ff8" />  
+<img width="302" height="222" alt="obraz" src="https://github.com/user-attachments/assets/0db6293d-88b2-42f0-8821-ccfc49a11ff8" />
+
+## Repeater
+You can set a repeater to repeat a section of the song. If both start and end point are set, when playback reaches the end, it will jump to the start of the repeated fragment.  
+Fragment will also repeat in the preview.  
+Marks of repeater set up:  
+<img width="573" height="55" alt="obraz" src="https://github.com/user-attachments/assets/709be3b1-03c9-461a-9498-f3a87c8a44df" />
