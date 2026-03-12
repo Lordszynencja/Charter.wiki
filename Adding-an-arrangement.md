@@ -160,4 +160,6 @@ You can use the preview to see how the chart will look like in the game or play 
   </details>
 </details>
 
+That's how you can edit the arrangement, for details on how to properly set different techniques, visit [Styling guide](https://github.com/Lordszynencja/Charter/wiki/Styling-guide).
+
 [Next step - Validating and fixing issues](https://github.com/Lordszynencja/Charter/wiki/Validating-and-fixing-issues)
