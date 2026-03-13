@@ -46,19 +46,10 @@
 
 ***
 
-bends  
 chords  
 harmonics  
 HOPO/tap  
 mutes  
-sections and phrases  
-slap/pop  
-slides (pitched/unpitched)  
-Staccato/quickly muted sounds
-tone changes  
-tremolo  
-vibrato  
-whammy bar  
 
 ***
 
@@ -95,3 +86,12 @@ whammy bar
 > ### No tremolo:  
 > <img width="308" height="108" alt="obraz" src="https://github.com/user-attachments/assets/30f41aef-7407-469b-8cc5-78cb68ee92bd" />
 </details>
+
+sections and phrases  
+slap/pop  
+slides (pitched/unpitched)  
+Staccato/quickly muted sounds  
+tone changes  
+tremolo  
+vibrato  
+whammy bar  
