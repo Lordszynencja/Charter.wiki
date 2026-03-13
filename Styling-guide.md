@@ -1,4 +1,12 @@
 TODO techniques:  
+<details>
+  <summary><h2>Accents</h2></summary>
+
+> Accents are sounds that are played in a way that makes them stand out, for example by picking the strings harder. They are usually tied to how 
+>
+> ## Examples
+> Accents on single notes:
+</details>
 accents  
 bends  
 chords  
@@ -8,6 +16,7 @@ mutes
 sections and phrases  
 slap/pop  
 slides (pitched/unpitched)  
+Staccato/quickly muted sounds
 tone changes  
 tremolo  
 vibrato  
