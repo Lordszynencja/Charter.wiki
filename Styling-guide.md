@@ -1,13 +1,25 @@
-TODO techniques:  
 <details>
   <summary><h2>Accents</h2></summary>
 
-> Accents are sounds that are played in a way that makes them stand out, for example by picking the strings harder. They are usually tied to how 
+> Accents are sounds that are played in a way that makes them stand out, for example by picking the strings harder. They are usually tied to the rhythm. Sometimes, instead of accenting main notes, the remaining notes are muted.  
+> In the game, accents are shown as highlight around the note head for single notes or a highlighted top of the chord box for chords.
 >
 > ## Examples
-> Accents on single notes:
+> Accents on single notes:  
+> <img width="578" height="78" alt="accents on single notes 2D" src="https://github.com/user-attachments/assets/5f163533-3151-4738-8cd5-437a7c442409" />  
+> <img width="226" height="323" alt="accents on single notes 3D" src="https://github.com/user-attachments/assets/85072740-01bc-452f-b9e6-94e15ba1afcd" />
+>
+> Accents on chords:  
+> <img width="594" height="181" alt="accents on chords 2D" src="https://github.com/user-attachments/assets/99cef492-36aa-45f0-81f1-45b9db0ef455" />  
+> <img width="290" height="304" alt="accents on chords 3D" src="https://github.com/user-attachments/assets/051d4eef-e451-43a0-a3aa-3623c4b72a32" />
+>
+> Accents at the end of fast strumming (power metal style), mostly used for better visibility of the chords:  
+> <img width="628" height="184" alt="power metal accents 2D" src="https://github.com/user-attachments/assets/4c138dfd-ae56-4a4b-9c6c-43cb59e50def" />  
+> <img width="347" height="332" alt="power metal accents 3D" src="https://github.com/user-attachments/assets/965b6f04-c9e4-4848-9741-8ecccac7d24f" />
 </details>
-accents  
+
+***
+
 bends  
 chords  
 harmonics  
@@ -21,6 +33,8 @@ tone changes
 tremolo  
 vibrato  
 whammy bar  
+
+***
 
 <details>
   <summary>Pick scrapes</summary>
