@@ -5,17 +5,51 @@
 > In the game, accents are shown as highlight around the note head for single notes or a highlighted top of the chord box for chords.
 >
 > ## Examples
-> Accents on single notes:  
+> ### Accents on single notes:  
 > <img width="578" height="78" alt="accents on single notes 2D" src="https://github.com/user-attachments/assets/5f163533-3151-4738-8cd5-437a7c442409" />  
 > <img width="226" height="323" alt="accents on single notes 3D" src="https://github.com/user-attachments/assets/85072740-01bc-452f-b9e6-94e15ba1afcd" />
 >
-> Accents on chords:  
+> ### Accents on chords:  
 > <img width="594" height="181" alt="accents on chords 2D" src="https://github.com/user-attachments/assets/99cef492-36aa-45f0-81f1-45b9db0ef455" />  
 > <img width="290" height="304" alt="accents on chords 3D" src="https://github.com/user-attachments/assets/051d4eef-e451-43a0-a3aa-3623c4b72a32" />
 >
-> Accents at the end of fast strumming (power metal style), mostly used for better visibility of the chords:  
+> ### Accents at the end of fast strumming (power metal style), mostly used for better visibility of the chords:  
 > <img width="628" height="184" alt="power metal accents 2D" src="https://github.com/user-attachments/assets/4c138dfd-ae56-4a4b-9c6c-43cb59e50def" />  
 > <img width="347" height="332" alt="power metal accents 3D" src="https://github.com/user-attachments/assets/965b6f04-c9e4-4848-9741-8ecccac7d24f" />
+</details>
+
+<details>
+  <summary><h2>Bends</h2></summary>
+
+> Bends require the player to move the string up or down to increase its tension. In the game it's shown by the tail of the note moving up or down. The change of height determines the strength of the bend.  
+> There can also be something called a prebend, which means that when picking the string, it's already bent.  
+> In the editor, the value of the bend is number of full steps it bends by (for example 0.5 is a half step bend).  
+>
+> ## Examples
+> ### Basic bend:  
+> <img width="269" height="64" alt="basic bend 2D" src="https://github.com/user-attachments/assets/355e4293-c566-44c8-95d7-f89aaed8fa89" />
+>
+> <img width="136" height="230" alt="basic bend 3D" src="https://github.com/user-attachments/assets/9fbcd5e1-7943-4b51-9729-3528af0cc76d" />
+>
+> <img width="121" height="152" alt="basic bend mid 3D" src="https://github.com/user-attachments/assets/fd0a5b72-66ab-4182-bb1a-b44cd0d6172c" />
+>
+> ### Chord with bend on one note:  
+> <img width="251" height="92" alt="chord bend 2D" src="https://github.com/user-attachments/assets/1376a0c7-c702-443f-9e56-7b349fae6456" />  
+> <img width="209" height="263" alt="chord bend 3D" src="https://github.com/user-attachments/assets/36cfb9e5-35c2-4761-a947-96255834fc0c" />
+>
+> ### Prebend:  
+> <img width="181" height="62" alt="prebend 2D" src="https://github.com/user-attachments/assets/d005c79c-a6ab-424c-96cd-c7758188d299" />  
+> <img width="233" height="273" alt="prebend 3D" src="https://github.com/user-attachments/assets/ee721672-f043-4af5-8156-8a1e06d4234a" />
+>
+> ### Bend with more complex shape:  
+> <img width="458" height="58" alt="complex bend 2D" src="https://github.com/user-attachments/assets/9324d246-f9a4-46e1-b26d-df396e285fe7" />  
+> <img width="224" height="286" alt="complex bend 3D" src="https://github.com/user-attachments/assets/596c0f8c-d45f-458a-8a8c-3cc3b9a9a0dc" />
+
+
+
+
+
+
 </details>
 
 ***
