@@ -32,8 +32,8 @@
 > <img width="121" height="152" alt="basic bend mid 3D" src="https://github.com/user-attachments/assets/fd0a5b72-66ab-4182-bb1a-b44cd0d6172c" />
 >
 > ### Chord with bend on one note:  
-> <img width="251" height="92" alt="chord bend 2D" src="https://github.com/user-attachments/assets/1376a0c7-c702-443f-9e56-7b349fae6456" /><br/>
-> <img width="209" height="263" alt="chord bend 3D" src="https://github.com/user-attachments/assets/36cfb9e5-35c2-4761-a947-96255834fc0c" />
+> <img width="172" height="89" alt="chord bend 2D" src="https://github.com/user-attachments/assets/6e3dc43b-ee52-4417-b7a2-d891e20cd782" /><br/>
+> <img width="307" height="283" alt="chord bend 3D" src="https://github.com/user-attachments/assets/ce2570a7-1e16-469f-b61d-170ffff27a2a" />
 >
 > ### Prebend:  
 > <img width="181" height="62" alt="prebend 2D" src="https://github.com/user-attachments/assets/d005c79c-a6ab-424c-96cd-c7758188d299" /><br/>
