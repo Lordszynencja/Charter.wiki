@@ -48,6 +48,10 @@
 
 chords  
 harmonics  
+<details>
+  <summary><h2>Harmonics</h2></summary>
+</details>
+
 HOPO/tap  
 mutes  
 
