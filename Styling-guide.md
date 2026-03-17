@@ -63,7 +63,8 @@ chords TODO
 > 
 > Pinch harmonics, which are artificial harmonics, are a bit more difficult as they are basically doing a harmonic while pressesing down a fret. Usually that's done by touching the string in a correct place with a picking hand's thumb as you pluck it with your pick, and usually, because of the position of the picking hand, it's a very high harmonic, x8-x10. You take the length of the string from fret to the sadddle, and divide it by the multiplier to get where the thumb should touch the string while you pick it.  
 > In the game, pinch harmonics only show which fret should be held while playing it, so you don't have to find which harmonic it is exactly.  
-> They are shown as notes with dark squished circles on them.
+> They are shown as notes with dark squished circles on them.  
+> Pinch harmonics can have sustains with vibrato, bends or slides.
 > 
 > ## Examples
 > ### Natural harmonics on 4th, 5th, 7th and 12th fret:  
