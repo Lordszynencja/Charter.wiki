@@ -84,7 +84,7 @@ HOPO/tap TODO
 mutes TODO  
 
 <details>
-  <summary>Pick scrapes</summary>
+  <summary><h2>Pick scrapes</h2></summary>
 
 > Pick scrapes are shown in game by marking them as `taps`, `slides down`, `tremolo` and `ignore`.  
 > The FHP should be set like for the taps, with top of it being where the picks crape starts. It's fine to use default width FHP.  
