@@ -125,6 +125,19 @@ tone changes TODO
 tremolo TODO  
 vibrato TODO  
 
+
+<details>
+  <summary><h2>Vibrato</h2></summary>
+
+> Vibrato is a slight bending and releasing of the string.  
+> In the game it's denoted as note tail being wavy, going up and down like a sinusoid.  
+> Vibrato shouldn't be used for open string except for special cases like whammy bar or behind the nut bending.
+>
+> ## Example
+> <img width="766" height="45" alt="obraz" src="https://github.com/user-attachments/assets/2215a65e-884d-4321-903a-bc8e2ee8c6a0" /><br/>
+> <img width="330" height="321" alt="vibrato 3D" src="https://github.com/user-attachments/assets/49d20650-7f8a-437f-bf58-83fe63b0274e" />
+</details>
+
 <details>
   <summary><h2>Whammy bar</h2></summary>
 
