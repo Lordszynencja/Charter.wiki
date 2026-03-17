@@ -123,7 +123,6 @@ slides (pitched/unpitched) TODO
 Staccato/quickly muted sounds TODO  
 tone changes TODO  
 tremolo TODO  
-vibrato TODO  
 
 
 <details>
