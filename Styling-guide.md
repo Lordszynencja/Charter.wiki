@@ -17,7 +17,6 @@
 > <img width="628" height="184" alt="power metal accents 2D" src="https://github.com/user-attachments/assets/4c138dfd-ae56-4a4b-9c6c-43cb59e50def" /><br/>
 > <img width="347" height="332" alt="power metal accents 3D" src="https://github.com/user-attachments/assets/965b6f04-c9e4-4848-9741-8ecccac7d24f" />
 </details>
-
 <details>
   <summary><h2>Bends</h2></summary>
 
