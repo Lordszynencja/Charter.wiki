@@ -17,6 +17,7 @@
 > <img width="628" height="184" alt="power metal accents 2D" src="https://github.com/user-attachments/assets/4c138dfd-ae56-4a4b-9c6c-43cb59e50def" /><br/>
 > <img width="347" height="332" alt="power metal accents 3D" src="https://github.com/user-attachments/assets/965b6f04-c9e4-4848-9741-8ecccac7d24f" />
 </details>
+
 <details>
   <summary><h2>Bends</h2></summary>
 
@@ -123,4 +124,11 @@ Staccato/quickly muted sounds TODO
 tone changes TODO  
 tremolo TODO  
 vibrato TODO  
-whammy bar TODO  
+
+<details>
+  <summary><h2>Whammy bar</h2></summary>
+
+> The game doesn't have any support of whammy bar, so every note that needs it to be used should be marked as ignored.  
+> It's fine to not describe it in any way, and remove the tail from the note so that Rocksmith doesn't try to interpret it while player is using whammy.  
+> If you want to show a whammy bar being used, you can do itby adding vibrato and a bend or a slide on it.
+</details>
