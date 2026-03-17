@@ -44,18 +44,43 @@
 > <img width="224" height="286" alt="complex bend 3D" src="https://github.com/user-attachments/assets/596c0f8c-d45f-458a-8a8c-3cc3b9a9a0dc" />
 </details>
 
-***
+chords TODO  
 
-chords  
-harmonics  
 <details>
   <summary><h2>Harmonics</h2></summary>
+
+> There are two types of harmonics you can set, normal and pinch.  
+> Normal harmonics are just natural harmonics, played by touching the string at the right place while plucking the string, without pressing it down to the fret. That causes the string to vibrate at a multiple of base frequency.  
+> Usual natural harmonics (on a 24 fret guitar):
+> - x2 - 12th fret (1/2 of the string length)
+> - x3 - 7th (1/3), 19th (2/3)
+> - x4 - 5th (1/4), 24th (3/4)
+> - x5 - 4th (1/5), 9th (2/5), 16th (3/5)
+> In the game, natural harmonics are shown on the fret where you should touch the string without pressing it down.
+> They are shown as notes with white circles on them.  
+> Natural harmonics should have no tails.  
+> Sometimes they are used to show that you are sliding while just touching the string and picking it, they should be then marked with `ignore`.
+> 
+> Pinch harmonics, which are artificial harmonics, are a bit more difficult as they are basically doing a harmonic while pressesing down a fret. Usually that's done by touching the string in a correct place with a picking hand's thumb as you pluck it with your pick, and usually, because of the position of the picking hand, it's a very high harmonic, x8-x10. You take the length of the string from fret to the sadddle, and divide it by the multiplier to get where the thumb should touch the string while you pick it.  
+> In the game, pinch harmonics only show which fret should be held while playing it, so you don't have to find which harmonic it is exactly.  
+> They are shown as notes with dark squished circles on them.
+> 
+> ## Examples
+> ### Natural harmonics on 4th, 5th, 7th and 12th fret:  
+> <img width="594" height="157" alt="natural harmonics 2D" src="https://github.com/user-attachments/assets/fae3842d-5894-4497-bda1-82df759e79ac" /><br/>
+> <img width="475" height="310" alt="natural harmonics 3D" src="https://github.com/user-attachments/assets/0bf9e71b-2239-4897-97b5-6d055675d49a" />
+>
+> ### Part with a pinch harmonic on 4th fret:  
+> <img width="402" height="70" alt="pinch harmonic 2D" src="https://github.com/user-attachments/assets/bd7ef902-cd40-402b-ad7e-dff0778412c6" /><br/>
+> <img width="260" height="319" alt="pinch harmonic 3D" src="https://github.com/user-attachments/assets/fbfe2b69-f6bf-4e08-ae37-cebf2f2f954f" />
+>
+> ### Tremolo slide without pressing down on the string:  
+> <img width="399" height="244" alt="tremolo harmonic slide 2D" src="https://github.com/user-attachments/assets/777bf405-6d22-4296-961e-e6b38ad75a78" /><br/>
+> <img width="327" height="256" alt="tremolo harmonic slide 3D" src="https://github.com/user-attachments/assets/611a0cb3-70df-4409-9f23-79e915db5884" />
 </details>
 
-HOPO/tap  
-mutes  
-
-***
+HOPO/tap TODO  
+mutes TODO  
 
 <details>
   <summary>Pick scrapes</summary>
@@ -91,11 +116,11 @@ mutes
 > <img width="308" height="108" alt="obraz" src="https://github.com/user-attachments/assets/30f41aef-7407-469b-8cc5-78cb68ee92bd" />
 </details>
 
-sections and phrases  
-slap/pop  
-slides (pitched/unpitched)  
-Staccato/quickly muted sounds  
-tone changes  
-tremolo  
-vibrato  
-whammy bar  
+sections and phrases TODO  
+slap/pop TODO  
+slides (pitched/unpitched) TODO  
+Staccato/quickly muted sounds TODO  
+tone changes TODO  
+tremolo TODO  
+vibrato TODO  
+whammy bar TODO  
