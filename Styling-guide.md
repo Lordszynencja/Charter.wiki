@@ -130,5 +130,5 @@ vibrato TODO
 
 > The game doesn't have any support of whammy bar, so every note that needs it to be used should be marked as ignored.  
 > It's fine to not describe it in any way, and remove the tail from the note so that Rocksmith doesn't try to interpret it while player is using whammy.  
-> If you want to show a whammy bar being used, you can do itby adding vibrato and a bend or a slide on it.
+> If you want to show a whammy bar being used, you can do it by adding vibrato and a bend or a slide on it.
 </details>
