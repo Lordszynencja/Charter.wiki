@@ -71,6 +71,12 @@
 </details>
 
 <details>
+  <summary><h2>Fret hand mutes (TODO)</h2></summary>
+
+> ## Examples
+</details>
+
+<details>
   <summary><h2>Harmonics</h2></summary>
 
 > There are two types of harmonics you can set, normal and pinch.  
@@ -104,8 +110,18 @@
 > <img width="327" height="256" alt="tremolo harmonic slide 3D" src="https://github.com/user-attachments/assets/611a0cb3-70df-4409-9f23-79e915db5884" />
 </details>
 
-HOPO/tap TODO  
-mutes TODO  
+<details>
+  <summary><h2>Hammer on/Pull off (TODO)</h2></summary>
+
+> ## Examples
+</details>
+
+<details>
+  <summary><h2>Palm mutes (TODO)</h2></summary>
+
+> ## Examples
+</details>
+
 
 <details>
   <summary><h2>Pick scrapes</h2></summary>
@@ -141,13 +157,57 @@ mutes TODO
 > <img width="308" height="108" alt="obraz" src="https://github.com/user-attachments/assets/30f41aef-7407-469b-8cc5-78cb68ee92bd" />
 </details>
 
-sections and phrases TODO  
-slap/pop TODO  
-slides (pitched/unpitched) TODO  
-Staccato/quickly muted sounds TODO  
-tone changes TODO  
-tremolo TODO  
+<details>
+  <summary><h2>Sections and phrases (TODO)</h2></summary>
 
+> ## Examples
+> ### Section:  
+> ### Phrase:  
+</details>
+
+<details>
+  <summary><h2>Slap/pop(TODO)</h2></summary>
+
+> ## Examples
+> ### Slap:  
+> ### Pop:  
+</details>
+
+<details>
+  <summary><h2>Slides (TODO)</h2></summary>
+
+> ## Examples
+> ### Pitched slide:  
+> ### Unpitched slide:  
+> ### Slide in:  
+> ### Chord slide:  
+</details>
+
+<details>
+  <summary><h2>Staccato (quickly muted sounds) (TODO)</h2></summary>
+
+> ## Examples
+</details>
+
+<details>
+  <summary><h2>Tap (TODO)</h2></summary>
+
+> ## Examples
+</details>
+
+<details>
+  <summary><h2>Tone changes (TODO)</h2></summary>
+
+> ## Examples
+</details>
+
+<details>
+  <summary><h2>Tremolo (TODO)</h2></summary>
+
+> ## Examples
+> ### Basic tremolo:  
+> ### Tremolo slide:  
+</details>
 
 <details>
   <summary><h2>Vibrato</h2></summary>
