@@ -104,6 +104,7 @@ You can use the preview to see how the chart will look like in the game or play 
 > When you save it, the position gets added with the specified values.  
 > You can move the values around by clicking and dragging.  
 > You can quickly edit the fret of the FHP by selecting it and typing the new value.  
+> You can also change the top fret by pressing `/` (slash) and then typing it.
 > Quick edit tab shows the same inputs as the popup.
   </details>
 
@@ -112,7 +113,8 @@ You can use the preview to see how the chart will look like in the game or play 
 
 > Notes have a few more ways of editing than other things.  
 > Basic adding and removing of notes is done by right clicking in the desired spot. You can also click and drag to add/remove a string of notes.  
-> When selected, you can change the frets of the notes by typing a new fret. This also moves the chords.
+> When selected, you can change the frets of the notes by typing a new fret. This also moves the chords.  
+> You can also change the slide of the note by pressing `/` (slash) and then typing the destination fret.
 > 
 > Using a scroll wheel you can change the length of the note tail, which is sustain.
 > 
