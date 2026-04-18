@@ -11,6 +11,8 @@ Phrase end flag cause the lyric to be last part in a line.
 
 <img width="362" height="172" alt="Vocal creation" src="https://github.com/user-attachments/assets/ca2614b0-b725-40e0-a4b6-50404e02832f" />
 
+Another way to place a vocal is to press `Ctrl + Space` to place one syllable from the Text tab. Syllables are determined by ending with either a - (dash), which causes it to be connected to next vocal, or space, which ends the word. If the next symbol is new line, then it will also be marked as phrase end.
+
 You can right click on the vocal to remove it or double left click to edit it. You can use `w` to toggle the "word part" flag and `e` to toggle the "phrase end" flag.
 
 Example of a vocal line, you can notice that it shows how it will look as a result on top of the editing area:
