@@ -27,7 +27,7 @@ Claps/metronome, changing speed and using stems can be useful when estimating if
 
 ## Leading silence  
 When you are done with the tempo map, you should add a leading silence to your chart. Standard requires first beat in the song to be at least 10 seconds in, with that time being silence. To quickly set it, use `Edit > Add default silence with empty bars`.  
-You want to have one empty measure for the COUNT phrase, so set the number of bars added accordingly, if you put first beat at the start of the song then add just 1, but if you put the first beat after a non-guitar intro, you need to fill that with bars and then add one. You can add leading silence multiple times if you add less than enough though so don't worry.  
+You want to have two empty measures for the COUNT phrase, so set the number of bars added accordingly, if you put first beat at the start of the song then add just 2, but if you put the first beat after a non-guitar intro, you need to fill that with bars and then add one. You can add leading silence multiple times if you add less than enough though so don't worry.  
 Before:  
 <img width="602" height="435" alt="tempo map before leading silence added" src="https://github.com/user-attachments/assets/ed7a8b6d-cecb-4278-8450-cf1c436b2d9e" />
 
