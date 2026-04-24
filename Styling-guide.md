@@ -23,63 +23,64 @@
 </details>
 
 <details>
+  <summary><h2>Arpeggio</h2></summary>
+
+> Arpeggios are sounds played together but strummed one after another, like plucking each string separately while holding a chord.  
+> They should be shown as hand shape under normal notes.
+>
+> ## Examples
+> ### Basic arpeggio:  
+> <img width="921" height="280" alt="arpeggio 2D" src="https://github.com/user-attachments/assets/d8a10ded-6c9b-485f-8f8b-664832fbb63b" /><br/>
+> <img width="316" height="335" alt="arpeggio 3D" src="https://github.com/user-attachments/assets/3bb66c35-2c5e-4e80-a452-e37c7bebf76c" />
+</details>
+
+<details>
   <summary><h2>Bends</h2></summary>
 
 > Bends require the player to move the string up or down to increase its tension. In the game it's shown by the tail of the note moving up or down. The change of height determines the strength of the bend.  
-> There can also be something called a prebend, which means that when picking the string, it's already bent.  
+> There can also be a prebend, which means that when picking the string, it's already bent.  
 > In the editor, the value of the bend is number of full steps it bends by (for example 0.5 is a half step bend).  
 >
 > ## Examples
 > ### Basic bend:  
-> <img width="269" height="64" alt="basic bend 2D" src="https://github.com/user-attachments/assets/355e4293-c566-44c8-95d7-f89aaed8fa89" /><br/>
-> <img width="136" height="230" alt="basic bend 3D" src="https://github.com/user-attachments/assets/9fbcd5e1-7943-4b51-9729-3528af0cc76d" />
-> <img width="121" height="152" alt="basic bend mid 3D" src="https://github.com/user-attachments/assets/fd0a5b72-66ab-4182-bb1a-b44cd0d6172c" />
+> <img width="165" height="64" alt="basic bend 2D" src="https://github.com/user-attachments/assets/7376d198-96af-43fe-a8ae-085448f04d2f" /><br/>
+> <img width="247" height="256" alt="basic bend 3D" src="https://github.com/user-attachments/assets/563ac3a6-9167-4437-8d87-a8b7f964b680" />
 >
 > ### Chord with bend on one note:  
-> <img width="172" height="89" alt="chord bend 2D" src="https://github.com/user-attachments/assets/6e3dc43b-ee52-4417-b7a2-d891e20cd782" /><br/>
-> <img width="307" height="283" alt="chord bend 3D" src="https://github.com/user-attachments/assets/ce2570a7-1e16-469f-b61d-170ffff27a2a" />
+> <img width="152" height="272" alt="chord bend 2D" src="https://github.com/user-attachments/assets/857543be-805c-4edd-98b0-3bc279cc065d" /><br/>
+> <img width="315" height="259" alt="chord bend 3D" src="https://github.com/user-attachments/assets/f905b3f3-40c8-4423-877d-5b478cd92e2d" />
 >
 > ### Prebend:  
-> <img width="181" height="62" alt="prebend 2D" src="https://github.com/user-attachments/assets/d005c79c-a6ab-424c-96cd-c7758188d299" /><br/>
-> <img width="233" height="273" alt="prebend 3D" src="https://github.com/user-attachments/assets/ee721672-f043-4af5-8156-8a1e06d4234a" />
+> <img width="175" height="65" alt="prebend 2D" src="https://github.com/user-attachments/assets/6ad9fbcd-6af5-406a-920f-33767cf674af" /><br/>
+> <img width="275" height="252" alt="prebend 3D" src="https://github.com/user-attachments/assets/af00be26-6ca9-460f-88a9-1bfd2474f822" />
 >
 > ### Bend with more complex shape:  
-> <img width="458" height="58" alt="complex bend 2D" src="https://github.com/user-attachments/assets/9324d246-f9a4-46e1-b26d-df396e285fe7" /><br/>
-> <img width="224" height="286" alt="complex bend 3D" src="https://github.com/user-attachments/assets/596c0f8c-d45f-458a-8a8c-3cc3b9a9a0dc" />
+> <img width="470" height="57" alt="complex bend 2D" src="https://github.com/user-attachments/assets/ada25a2f-d89a-4570-819b-87cafb6604ff" /><br/>
+> <img width="241" height="260" alt="complex bend 3D" src="https://github.com/user-attachments/assets/993f6202-b3c6-4056-ad3f-bd820e3e00f2" />
 </details>
 
 <details>
-  <summary><h2>Chords (TODO)</h2></summary>
+  <summary><h2>Chords</h2></summary>
 
-> Chords are sets of notes played together. In music, a chord is at least 3 different sounds, but some double stops (for example power chords) are also called chords sometimes. In the editor, more than one note is called a chord (or a chord template).  
-> Chords are closely related to the hand shapes. They show how long the chord should be held for, and in most cases the chord notes shouldn't have sustains. Repeating chords also show up as just a box instead of showing notes repeatedly.  
-> Exception to not showing tails is when there's either a technique used on the chord sustain (vibrato, tremolo, slide) or in some cases for long double stops.  
-> You can force the chord to not show notes with "Only box" option, relevant if the chord's template is different than hand shape's template. Usually though if the notes show on the repeats that means you should sync chord with the hand shape, you can use hand shape's `Set template on chords` button for that.  
-> You can also force the notes to be shown and the chord box to disappear, making it look like few normal notes played togehter, by using the `Split` option. this is used for chords which are linked to (for example to make a slide) or specific techniques like pick scrapes.  
-> Chords should be named accordingly, unless they are double stops that are used in solos or other places where they could make sightreading more difficult.
+> Chords are sets of notes played together. In music, a chord is at least 3 different sounds, but some double stops (for example power chords) are also called chords. In the editor, more than one note is called a chord (or a chord template).  
+> Chords are closely related to the hand shapes. Hand shapes show how long the chord should be held for, and the chord notes shouldn't have sustains. Repeating chords also show up as a box instead of showing notes repeatedly.  
+> Exception to not having sustain is when there's either a technique used on the chord sustain (vibrato, tremolo, slide) or in some cases for long double stops.  
+> You can force the chord to not show notes with "Only box" option, relevant if the chord's template is different than hand shape's template. Usually though if the notes show on the repeats that means you should sync chord with the hand shape, you can use hand shape's `Set template on chords` button for that. Example exception is when you want to make a muted version of the chord to have less notes, while still being shown on the same hand shape.  
+> You can also force the notes to be shown and the chord box to disappear, making it look like few normal notes played togehter, by using the `Split` option. this is used for chords which are linked to (for example to make a slide) or specific techniques like multi string pick scrapes.  
+> Chords should usually be named, unless they are double stops that are used in solos or other places where they could make sightreading more difficult.
 >
 > ## Examples
-> ### Simple chord held for a full measure:  
-> <img width="851" height="279" alt="chord 2D" src="https://github.com/user-attachments/assets/52b2d3e4-d484-4344-8bcb-b1b396ae18ea" /><br/>
-> <img width="300" height="275" alt="chord 3D" src="https://github.com/user-attachments/assets/b5788ec7-32a6-4740-a109-e7dd1ff2f908" />
->
-> ### Repeated chords:  
-> <img width="847" height="294" alt="repeated chord 2D" src="https://github.com/user-attachments/assets/80ff24c5-62cf-489a-84be-d65c7b40fdec" /><br/>
-> <img width="281" height="261" alt="repeated chord 3D" src="https://github.com/user-attachments/assets/fca13cd5-27d3-48a1-a566-84899ed632c2" />
->
-> ### Double stop with slide (notice that hand shape ends when the slide starts):  
-> <img width="235" height="285" alt="chord slide 2D" src="https://github.com/user-attachments/assets/854bc13b-79ce-4a30-93d0-5238b486f52f" /><br/>
-> <img width="316" height="284" alt="chord slide 3D" src="https://github.com/user-attachments/assets/a1a5a7c3-dbbb-4aa8-977b-c6333aa0cf64" />
+> ### Simple chord held for a full measure and then strummed few more times:  
+> <img width="1382" height="284" alt="chord 2D" src="https://github.com/user-attachments/assets/a5a72943-cb20-40d1-86f7-069c22f0e433" /><br/>
+> <img width="324" height="336" alt="chord 3D" src="https://github.com/user-attachments/assets/6a9084b1-5b82-43ec-92cc-46f1dee163>
 >
 > ### Chords between single notes (if notes are very close, you can use accent to higlight the chord box more):  
 > <img width="782" height="292" alt="chords between notes 2D" src="https://github.com/user-attachments/assets/673085e2-c1ad-40ee-aca6-265ec25e4fd3" /><br/>
 > <img width="242" height="313" alt="chords between notes 3D" src="https://github.com/user-attachments/assets/f919d3e6-ec71-4302-8e33-e24e9d1ac023" />
-</details>
-
-<details>
-  <summary><h2>Fret hand mutes (TODO)</h2></summary>
-
-> ## Examples
+>
+> ### Chords with mutes with box only:  
+> <img width="940" height="276" alt="box only example 2D" src="https://github.com/user-attachments/assets/a4262bb1-5a99-4182-b99d-cdcf5c34a5f2" /><br/>
+> <img width="297" height="311" alt="box only example 3D" src="https://github.com/user-attachments/assets/a3a97959-2fe1-4bf4-9c5a-c22747f840a1" />
 </details>
 
 <details>
@@ -94,8 +95,7 @@
 > - x5 - 4th (1/5), 9th (2/5), 16th (3/5)
 > In the game, natural harmonics are shown on the fret where you should touch the string without pressing it down.
 > They are shown as notes with white circles on them.  
-> Natural harmonics should have no tails.  
-> Sometimes they are used to show that you are sliding while just touching the string and picking it, they should be then marked with `ignore`.
+> Natural harmonics should have no sustain.
 > 
 > Pinch harmonics, which are artificial harmonics, are a bit more difficult as they are basically doing a harmonic while pressesing down a fret. Usually that's done by touching the string in a correct place with a picking hand's thumb as you pluck it with your pick, and usually, because of the position of the picking hand, it's a very high harmonic, x8-x10. You take the length of the string from fret to the sadddle, and divide it by the multiplier to get where the thumb should touch the string while you pick it.  
 > In the game, pinch harmonics only show which fret should be held while playing it, so you don't have to find which harmonic it is exactly.  
@@ -103,31 +103,53 @@
 > Pinch harmonics can have sustains with vibrato, bends or slides.
 > 
 > ## Examples
-> ### Natural harmonics on 4th, 5th, 7th and 12th fret:  
-> <img width="594" height="157" alt="natural harmonics 2D" src="https://github.com/user-attachments/assets/fae3842d-5894-4497-bda1-82df759e79ac" /><br/>
-> <img width="475" height="310" alt="natural harmonics 3D" src="https://github.com/user-attachments/assets/0bf9e71b-2239-4897-97b5-6d055675d49a" />
+> ### Natural harmonics:  
+> <img width="733" height="271" alt="natural harmonics 2D" src="https://github.com/user-attachments/assets/8ea6fa2e-8135-4277-8cdb-baa303a4602e" /><br/>
+> <img width="274" height="275" alt="natural harmonics 3D" src="https://github.com/user-attachments/assets/78c7d58a-5261-4944-a3a1-35521b2dc455" />
 >
-> ### Part with a pinch harmonic on 4th fret:  
-> <img width="402" height="70" alt="pinch harmonic 2D" src="https://github.com/user-attachments/assets/bd7ef902-cd40-402b-ad7e-dff0778412c6" /><br/>
-> <img width="260" height="319" alt="pinch harmonic 3D" src="https://github.com/user-attachments/assets/fbfe2b69-f6bf-4e08-ae37-cebf2f2f954f" />
->
-> ### Tremolo slide without pressing down on the string:  
-> <img width="399" height="244" alt="tremolo harmonic slide 2D" src="https://github.com/user-attachments/assets/777bf405-6d22-4296-961e-e6b38ad75a78" /><br/>
-> <img width="327" height="256" alt="tremolo harmonic slide 3D" src="https://github.com/user-attachments/assets/611a0cb3-70df-4409-9f23-79e915db5884" />
+> ### Pinch harmonics with bend on last one:  
+> <img width="936" height="59" alt="pinch harmonics 2D" src="https://github.com/user-attachments/assets/3ff76e9d-9bf2-4c5b-85e1-8fd07811c76b" /><br/>
+> <img width="221" height="291" alt="pinch harmonics 3D" src="https://github.com/user-attachments/assets/701a9842-bc58-4b41-87e3-7b8b805b9df8" />
 </details>
 
 <details>
-  <summary><h2>Hammer on/Pull off (TODO)</h2></summary>
+  <summary><h2>Hammer on/Pull off/Tap</h2></summary>
 
+> Hammer ons are played by playing one sound and then pressing the string on a higher fret with your fretting hand in a way to keep it ringing.  
+> In the game they are shown with white arrow pointing down.
+>
+> Pull offs are played by releasing string onto a lower fret while plucking the string with the finger that releases.  
+> In the game they are shown with white arrow pointing up.
+>
+> Trills are series of hammer ons and pulls offs played fast.
+>
+> Taps are played by striking the string at specific fret hard enough to make it ring.  
+> In the game they are shown with dark, wide arrow pointing down.  
+> When a tap is used, if it's tapped with picking hand, the FHP should be extended instead of moved.
+>
 > ## Examples
+> ### Hammer on:  
+> <img width="189" height="65" alt="hammer on 2D" src="https://github.com/user-attachments/assets/3eb8aca3-c717-49b1-9dc8-c153d38aaf84" /><br/>
+> <img width="267" height="240" alt="hammer on 3D" src="https://github.com/user-attachments/assets/eb1297df-eefe-4bcd-b868-6efe29b3c694" />
+>
+> ### Pull off:  
+> <img width="183" height="60" alt="pull off 2D" src="https://github.com/user-attachments/assets/335f5156-fbc5-4b10-abc1-31745fc2d888" /><br/>
+> <img width="265" height="222" alt="pull off 3D" src="https://github.com/user-attachments/assets/e4063f37-e71d-4d90-b546-1f19dddb9ba1" />
+>
+> ### Trill:  
+> <img width="453" height="52" alt="trill 2D" src="https://github.com/user-attachments/assets/658a2f13-9541-4a6e-8d4a-f07ee1f06df9" /><br/>
+> <img width="241" height="229" alt="trill 3D" src="https://github.com/user-attachments/assets/bc2ba3c4-2241-46f7-b600-4f19c184cac5" />
+>
+> ### Tapping section:  
+> <img width="884" height="58" alt="tapping 2D" src="https://github.com/user-attachments/assets/e3a8e2bc-81a2-4292-b7d1-2c122fb04804" />
+> <img width="362" height="286" alt="tapping 3D" src="https://github.com/user-attachments/assets/05c310e2-89bf-4976-870a-1776ff2eea01" />
 </details>
 
 <details>
-  <summary><h2>Palm mutes (TODO)</h2></summary>
+  <summary><h2>Mutes (TODO)</h2></summary>
 
 > ## Examples
 </details>
-
 
 <details>
   <summary><h2>Pick scrapes</h2></summary>
@@ -187,18 +209,6 @@
 > ### Unpitched slide:  
 > ### Slide in:  
 > ### Chord slide:  
-</details>
-
-<details>
-  <summary><h2>Staccato (quickly muted sounds) (TODO)</h2></summary>
-
-> ## Examples
-</details>
-
-<details>
-  <summary><h2>Tap (TODO)</h2></summary>
-
-> ## Examples
 </details>
 
 <details>
