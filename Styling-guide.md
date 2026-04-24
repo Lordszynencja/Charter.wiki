@@ -146,9 +146,23 @@
 </details>
 
 <details>
-  <summary><h2>Mutes (TODO)</h2></summary>
+  <summary><h2>Mutes</h2></summary>
 
+> Mutes are used to change the guitar sound to be more percussive while still being of specific note.
+>
+> Palm mutes are marked with dark X, and are played by pressing the palm of your picking hand against the strings as you strum.
+>
+> Full mutes, or fret hand mutes, are marked with white X, and are played by touching the strings with your fretting hand, without pressing the strings down to the fret.  
+> Fully muted chords never show notes, even for the first chord in the hand shape (but first non-fully muted chord will show notes instead).
+>
 > ## Examples
+> ### Palm mutes:  
+> <img width="1089" height="278" alt="palm mutes 2D" src="https://github.com/user-attachments/assets/702c96c5-2663-45fa-b08b-a7c258dfdcb5" /><br/>
+> <img width="320" height="276" alt="palm mutes 3D" src="https://github.com/user-attachments/assets/d4566b5a-71b3-46b4-bb13-f8338e9a342c" />
+>
+> ### Full mutes (notice that for chords, first non-fully muted chord shows notes:
+> <img width="1094" height="277" alt="full mutes 2D" src="https://github.com/user-attachments/assets/4d2c45fa-2202-4f6a-a4ad-add89f2ed5de" /><br/>
+> <img width="295" height="315" alt="full mutes 3D" src="https://github.com/user-attachments/assets/c350533f-2446-4966-8c37-360aa68d875e" />
 </details>
 
 <details>
@@ -186,35 +200,82 @@
 </details>
 
 <details>
-  <summary><h2>Sections and phrases (TODO)</h2></summary>
+  <summary><h2>Sections and phrases</h2></summary>
 
+> Sections are parts of the song like Intro, Verse, Riff or Solo. They show in the game as orange bar on the difficulty graph.  
+> `No guitar` is a special type of section that is used for parts where the guitar doesn't play. It should contain no notes.
+>
+> Phrases are parts of the song that contain a small fragment of the song, usually 4 or 8 measures. One section can contain multiple phrases.  
+> Phrases can repeat, and repeated phrases level up together in the game. DLCB handles linking phrases if such option is enabled, then all you need to do is split the song properly.
+>
 > ## Examples
-> ### Section:  
-> ### Phrase:  
+> ### Section with repeating phrases (similar phrases will be linked to level up together):  
+> <img width="974" height="341" alt="section" src="https://github.com/user-attachments/assets/3584c788-8e91-435c-abc7-8c04850c60ce" />
+>
+> ### No guitar section:  
+> <img width="1232" height="349" alt="no guitar section" src="https://github.com/user-attachments/assets/a0889af4-8355-4db3-b83a-c8c793f878f2" />
+>
+> ### section with different phrases:  
+> <img width="1665" height="348" alt="obraz" src="https://github.com/user-attachments/assets/0eb7270a-471d-47ad-a0b3-588a9ac4cc11" />
 </details>
 
 <details>
-  <summary><h2>Slap/pop(TODO)</h2></summary>
+  <summary><h2>Slap/pop</h2></summary>
 
+> Slap and pop are special ways of picking the string, usually used on bass.
+>
 > ## Examples
 > ### Slap:  
+> <img width="57" height="51" alt="slap 2D" src="https://github.com/user-attachments/assets/bf0c9571-4cbe-4c84-ac34-0dc27e97c929" /><br/>
+> <img width="181" height="82" alt="slap 3D" src="https://github.com/user-attachments/assets/4b56e74f-f54d-4844-96bb-214a77736680" />
+>
 > ### Pop:  
+> <img width="51" height="52" alt="pop 2D" src="https://github.com/user-attachments/assets/b1fcf28b-aa2c-40b1-ac1d-da4204fdfbe0" />
+> <img width="154" height="54" alt="pop 3D" src="https://github.com/user-attachments/assets/0d8e5517-c698-4bc6-80e6-6ef34ec34c2d" />
 </details>
 
 <details>
-  <summary><h2>Slides (TODO)</h2></summary>
+  <summary><h2>Slides</h2></summary>
 
+> Slides are played by moving your hand to change the fret without lifting the fingers.  
+> If you want to start the slide at a specific point after playing the note, make a new note where the slide should start and link the previous note to it.  
+> For chords, the hand shape should end where the slide starts.
+>
+> Unpitched slides symbolize slides that should "fade", and are used for slide outs up or down. They should never be linked to next note.
+>
+> Slides that aren't unpitched are linked to the next note that's on the target fret.  
+> Making the note linked to next automatically makes it a pitched slide.  
+> As the fretting hand moves with the slide, the note it lands on should have new FHP, moved by how many frets were slid over.
+>
+> Slide ins and short slide outs should be marked as ignored.  
+> For a slide in, the FHP should be changed so that the slide is started with correct finger.
+>
 > ## Examples
-> ### Pitched slide:  
 > ### Unpitched slide:  
-> ### Slide in:  
-> ### Chord slide:  
+> <img width="336" height="60" alt="unpitched slide 2D" src="https://github.com/user-attachments/assets/750f032f-f9fa-46ec-8bad-803023b12c68" /><br/>
+> <img width="299" height="227" alt="unpitched slide 3D" src="https://github.com/user-attachments/assets/fcbeb315-7e95-4816-8393-980e9b569018" /><br/>
+> <img width="325" height="267" alt="unpitched chord slide 2D" src="https://github.com/user-attachments/assets/63da948a-3899-45a5-827f-422ca6fa84ec" /><br/>
+> <img width="245" height="242" alt="unpitched chord slide 3D" src="https://github.com/user-attachments/assets/d3127176-e242-4dff-abcc-459772b368fc" />
+>
+> ### Pitched slide:  
+> <img width="315" height="150" alt="pitched slide 2D" src="https://github.com/user-attachments/assets/b67d1215-53c6-4a44-ade6-29344d13992b" /><br/>
+> <img width="237" height="224" alt="pitched slide 3D" src="https://github.com/user-attachments/assets/84985c3f-046b-4809-b4cc-384afd398f0e" /><br/>
+> <img width="318" height="293" alt="pitched chord slide 2D" src="https://github.com/user-attachments/assets/92453143-6a49-41fe-9330-c064c53c9e7d" /><br/> <img width="266" height="222" alt="pitched chord slide 3D" src="https://github.com/user-attachments/assets/9f2cffd8-e491-47d0-b88e-0f8383f04194" />
+>
+> ### Slide in (notice that the FHP makes a jump):  
+> <img width="317" height="150" alt="slide in 2D" src="https://github.com/user-attachments/assets/39e57a00-eaa0-4dff-a0a8-60e19469a868" /><br/>
+> <img width="275" height="257" alt="slide in 3D" src="https://github.com/user-attachments/assets/e0561f4a-05b3-4924-9d5e-0b5b755776fd" />
 </details>
 
 <details>
-  <summary><h2>Tone changes (TODO)</h2></summary>
+  <summary><h2>Tone changes</h2></summary>
 
+> Tone changes are used to change the tone used while playing the song. They should be placed before the tone should be used for a note as switching has small delay, usually 1/8 or 1/16 of beat is enough.  
+> There is a special behavior of the midi player where if the tone name contains "overdrive" or "distortion", the midi tone used will change.
+>
 > ## Examples
+> <img width="98" height="282" alt="tone change" src="https://github.com/user-attachments/assets/ad00c779-a705-4dc7-89cf-786f31f13276" /><br/>
+> <img width="1641" height="294" alt="tone changes" src="https://github.com/user-attachments/assets/957773d3-aaf4-4bfb-8787-0ebf8b424706" />
 </details>
 
 <details>
@@ -233,7 +294,7 @@
 > Vibrato shouldn't be used for open string except for special cases like whammy bar or behind the nut bending.
 >
 > ## Example
-> <img width="766" height="45" alt="obraz" src="https://github.com/user-attachments/assets/2215a65e-884d-4321-903a-bc8e2ee8c6a0" /><br/>
+> <img width="766" height="45" alt="vibrato 2D" src="https://github.com/user-attachments/assets/2215a65e-884d-4321-903a-bc8e2ee8c6a0" /><br/>
 > <img width="330" height="321" alt="vibrato 3D" src="https://github.com/user-attachments/assets/49d20650-7f8a-437f-bf58-83fe63b0274e" />
 </details>
 
