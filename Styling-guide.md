@@ -10,12 +10,16 @@
 > <img width="226" height="323" alt="accents on single notes 3D" src="https://github.com/user-attachments/assets/85072740-01bc-452f-b9e6-94e15ba1afcd" />
 > 
 > ### Accents on chords:  
-> <img width="594" height="181" alt="accents on chords 2D" src="https://github.com/user-attachments/assets/99cef492-36aa-45f0-81f1-45b9db0ef455" /><br/>
-> <img width="290" height="304" alt="accents on chords 3D" src="https://github.com/user-attachments/assets/051d4eef-e451-43a0-a3aa-3623c4b72a32" />
+> <img width="470" height="282" alt="accents on chords 2D" src="https://github.com/user-attachments/assets/c431c1c1-0451-4b61-8d2e-f9ba4f7f0097" /><br/>
+> <img width="328" height="281" alt="accents on chords 3D" src="https://github.com/user-attachments/assets/18ae5414-d14d-4869-a7f0-9ef262f184fa" />
 >
 > ### Accents at the end of fast strumming (power metal style), mostly used for better visibility of the chords:  
-> <img width="628" height="184" alt="power metal accents 2D" src="https://github.com/user-attachments/assets/4c138dfd-ae56-4a4b-9c6c-43cb59e50def" /><br/>
+> <img width="436" height="282" alt="power metal accents 2D" src="https://github.com/user-attachments/assets/6d684296-837e-4376-8a21-d3df527e81a2" /><br/>
 > <img width="347" height="332" alt="power metal accents 3D" src="https://github.com/user-attachments/assets/965b6f04-c9e4-4848-9741-8ecccac7d24f" />
+>
+> ### Staccato (sharply cut sounds, notice short hand shapes):  
+> <img width="433" height="286" alt="staccato 2D" src="https://github.com/user-attachments/assets/a08d0092-cdf7-4770-a366-85ef77853bda" /><br/>
+> <img width="308" height="305" alt="staccato 3D" src="https://github.com/user-attachments/assets/f47652df-0b16-4d84-8912-e8fa9f10dcd0" />
 </details>
 
 <details>
