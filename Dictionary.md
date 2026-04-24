@@ -19,6 +19,9 @@ The whole information related to a song. It contains tempo map, all the arrangem
 ## Chord
 Set of notes hat should be played together. The name, fretting and fingering is decided by the template.
 
+## Chord box
+The rectangle that shows in the game to show that the set of notes is a chord.
+
 ## Chord template
 Name, frets and fingering of a chord. Chord templates are used for chords and hand shapes.
 
