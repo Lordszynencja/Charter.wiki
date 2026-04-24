@@ -279,11 +279,29 @@
 </details>
 
 <details>
-  <summary><h2>Tremolo (TODO)</h2></summary>
+  <summary><h2>Tremolo</h2></summary>
 
+> Tremolo is played by quickly strumming the strings while holding a note.  
+> They show in the game by using jagged tail.  
+> They can be used together with slides or bends, and also mutes.  
+> If used with full mutes, they are usually marked as quickly paced notes with natural harmonic and ignored flags instead of tremolo.
+>
 > ## Examples
 > ### Basic tremolo:  
+> <img width="1060" height="277" alt="tremolo 2D" src="https://github.com/user-attachments/assets/641fe2a8-4908-40d3-a1ce-d5a82a0ec102" /><br/>
+> <img width="259" height="248" alt="tremolo 3D" src="https://github.com/user-attachments/assets/f08368ab-8557-4d0d-a396-35c0028e3610" />
+>
 > ### Tremolo slide:  
+> <img width="313" height="50" alt="tremolo slide 2D" src="https://github.com/user-attachments/assets/20673372-a824-422b-87d8-a8ed6074b370" /><br/>
+> <img width="251" height="224" alt="tremolo slide 3D" src="https://github.com/user-attachments/assets/d5528ae6-d38b-4bfe-9269-3c33a6ed604d" />
+>
+> ### Tremolo bend:  
+> <img width="589" height="56" alt="tremolo bend 2D" src="https://github.com/user-attachments/assets/6c7a55fd-061e-49df-b13f-80b8a5cca752" /><br/>
+> <img width="237" height="321" alt="tremolo bend 3D" src="https://github.com/user-attachments/assets/c4c4fbb1-9332-4022-9ded-458047ac6be9" />
+>
+> ### Tremolo full mute slide (notes don't actually have tremolo flag and are set as ignored):  
+> <img width="463" height="255" alt="tremolo full mute 2D" src="https://github.com/user-attachments/assets/296f6b29-a0f4-41e4-9094-75b87d7415cc" /><br/>
+> <img width="329" height="244" alt="tremolo full mute 3D" src="https://github.com/user-attachments/assets/291b6060-b5e5-45ff-9271-00c2e602728e" />
 </details>
 
 <details>
