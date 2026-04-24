@@ -50,23 +50,25 @@
 > Chords are sets of notes played together. In music, a chord is at least 3 different sounds, but some double stops (for example power chords) are also called chords sometimes. In the editor, more than one note is called a chord (or a chord template).  
 > Chords are closely related to the hand shapes. They show how long the chord should be held for, and in most cases the chord notes shouldn't have sustains. Repeating chords also show up as just a box instead of showing notes repeatedly.  
 > Exception to not showing tails is when there's either a technique used on the chord sustain (vibrato, tremolo, slide) or in some cases for long double stops.  
+> You can force the chord to not show notes with "Only box" option, relevant if the chord's template is different than hand shape's template. Usually though if the notes show on the repeats that means you should sync chord with the hand shape, you can use hand shape's `Set template on chords` button for that.  
+> You can also force the notes to be shown and the chord box to disappear, making it look like few normal notes played togehter, by using the `Split` option. this is used for chords which are linked to (for example to make a slide) or specific techniques like pick scrapes.  
 > Chords should be named accordingly, unless they are double stops that are used in solos or other places where they could make sightreading more difficult.
 >
 > ## Examples
 > ### Simple chord held for a full measure:  
-> <img width="760" height="316" alt="chord 2D" src="https://github.com/user-attachments/assets/311be486-3243-453e-8c44-cba4e9f84721" /><br/>
+> <img width="851" height="279" alt="chord 2D" src="https://github.com/user-attachments/assets/52b2d3e4-d484-4344-8bcb-b1b396ae18ea" /><br/>
 > <img width="300" height="275" alt="chord 3D" src="https://github.com/user-attachments/assets/b5788ec7-32a6-4740-a109-e7dd1ff2f908" />
 >
 > ### Repeated chords:  
-> <img width="772" height="290" alt="repeated chord 2D" src="https://github.com/user-attachments/assets/c54b2bf4-6141-493c-803e-bc9d75294c2d" /><br/>
+> <img width="847" height="294" alt="repeated chord 2D" src="https://github.com/user-attachments/assets/80ff24c5-62cf-489a-84be-d65c7b40fdec" /><br/>
 > <img width="281" height="261" alt="repeated chord 3D" src="https://github.com/user-attachments/assets/fca13cd5-27d3-48a1-a566-84899ed632c2" />
 >
-> ### Double stop with slide (notice that hand shape is shorter than tail for a slide):  
-> <img width="175" height="300" alt="chord slide 2D" src="https://github.com/user-attachments/assets/a066be57-3598-4a6e-b7cd-1957e415f1d3" /><br/>
-> <img width="303" height="260" alt="chord slide 3D" src="https://github.com/user-attachments/assets/9ef39cc8-f755-4d25-b035-868afa046e08" />
+> ### Double stop with slide (notice that hand shape ends when the slide starts):  
+> <img width="235" height="285" alt="chord slide 2D" src="https://github.com/user-attachments/assets/854bc13b-79ce-4a30-93d0-5238b486f52f" /><br/>
+> <img width="316" height="284" alt="chord slide 3D" src="https://github.com/user-attachments/assets/a1a5a7c3-dbbb-4aa8-977b-c6333aa0cf64" />
 >
 > ### Chords between single notes (if notes are very close, you can use accent to higlight the chord box more):  
-> <img width="519" height="312" alt="chords between notes 2D" src="https://github.com/user-attachments/assets/58983b9c-71f8-492f-bf6e-31515d054c0f" /><br/>
+> <img width="782" height="292" alt="chords between notes 2D" src="https://github.com/user-attachments/assets/673085e2-c1ad-40ee-aca6-265ec25e4fd3" /><br/>
 > <img width="242" height="313" alt="chords between notes 3D" src="https://github.com/user-attachments/assets/f919d3e6-ec71-4302-8e33-e24e9d1ac023" />
 </details>
 
