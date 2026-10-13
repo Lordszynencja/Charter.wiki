@@ -126,8 +126,8 @@ You can use the preview to see how the chart will look like in the game or play 
 >
 > Quick edit tab for notes is a bit more robust than for other things, consisting of multiple parts:
 > - Note flags
->> List of different values you can set for the notes. On top there is also selector to edit only selected strings.  
->> <img width="263" height="387" alt="obraz" src="https://github.com/user-attachments/assets/efd7779c-4506-43f3-8da9-dffe1cb8d188" />
+>> List of different values you can set for the notes.
+>> <img width="320" height="393" alt="obraz" src="https://github.com/user-attachments/assets/f9b52222-2660-4276-b98e-ca11135816e8" />
 >> 
 >> Values specific to charting:
 >> - Link next: flag used to set the note to have tail extending until next note and joining with it.
@@ -136,8 +136,8 @@ You can use the preview to see how the chart will look like in the game or play 
 >> - Ignore: Makes the RS engine skip the note when checking for accuracy.
 >> - Pass other notes: Lets you extend the tail of the note past other notes.
 > - Chord template editor
->> Allows you to change the name and the shape of the chord.  
->> <img width="563" height="269" alt="obraz" src="https://github.com/user-attachments/assets/6c0746af-7972-4b0d-83a1-daf10f1d00a7" />
+>> Allows you to change the name and the shape of the chord. To the right of it is selection of specific strings for editing (if you want to, for example, set slide or some status on a specific note in a chord).  
+>> <img width="707" height="360" alt="obraz" src="https://github.com/user-attachments/assets/f3ae6183-7319-49b6-933a-b59e187b20f3" />
 >>
 >> You can change name by typing it or clicking a button to have some suggestions to pick from.  
 >> If you want to reuse previous chord template, you can type the name or frets of it to get a list you can pick from.  
